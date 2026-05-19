@@ -1,0 +1,20 @@
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS                     PORTS               NAMES
+5820bc4a224f        scouting-app        "python app.py"     2 minutes ago       Exited (0) 2 minutes ago                       samplerunning
+--- LOGS DEL CONTENEDOR ---
+[+] Conectando de manera segura con football-data.org...
+
+=============================================
+       REPORTE DE MÉTRICAS DE FÚTBOL         
+=============================================
+
+[+] Conexión exitosa. Se encontraron 13 competiciones disponibles.
+
+Muestreo de algunas Competencias Activas:
+---------------------------------------------
+• LIGA: Campeonato Brasileiro Série A (BSA) - Región: Brazil
+• LIGA: Championship (ELC) - Región: England
+• LIGA: Premier League (PL) - Región: England
+• LIGA: UEFA Champions League (CL) - Región: Europe
+• LIGA: European Championship (EC) - Región: Europe
+
+[+] Procesamiento de métricas finalizado con éxito.
